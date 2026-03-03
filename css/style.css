@@ -1,0 +1,74 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#app {
+  width: 100%;
+  max-width: 1000px;
+  padding: 20px;
+  background: #0d1117;
+  border-radius: 15px;
+  text-align: center;
+}
+
+/* SYMBOL BAR */
+
+.symbol-bar {
+  margin: 10px 0;
+  font-size: 26px;
+  letter-spacing: 12px;
+}
+
+.symbol {
+  transition: 0.3s;
+  opacity: 1;
+}
+
+/* TIMER */
+
+.timer {
+  margin-top: 5px;
+  font-size: 18px;
+  color: #ffcc00;
+}
+
+/* MAZE */
+
+.maze-grid {
+  display: grid;
+  margin: 20px auto;
+  max-width: 95vw;
+  touch-action: none;
+}
+
+.maze-cell {
+  aspect-ratio: 1/1;
+  border: 1px solid #111;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 13px;
+  color: #bbb;
+}
+
+.maze-cell.wall {
+  background: #4b0000;
+}
+
+.maze-cell.player {
+  background: #00e5ff;
+  box-shadow: 0 0 12px #00e5ff;
+}
